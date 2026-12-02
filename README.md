@@ -1,7 +1,11 @@
 # FH6 on Mac
 
 Forza Horizon 6 running through CrossOver and Apple's Game Porting Toolkit, with fixes for startup, timing, graphics, saved sign-in and online sessions. The October 24 and 25 tests reached driving, populated shared free roam and The Eliminator on build 461.691. Several audio and rendering problems remain, along with recurring frame pauses  
-This repo contains the source, patches, setup notes and experiments from that work. You'll need your own copies of FH6, CrossOver and GPTK. **Setup is manual and the fixes target specific builds.** The lab runs establish the gameplay results. The exported tools have separate checks, but setup from an empty checkout and bottle has not been replayed end to end
+This repo contains the source, patches, setup notes and experiments from that work. You'll need your own copies of FH6, CrossOver and GPTK. **Setup is manual and the fixes target specific builds.** The lab runs establish the gameplay results. The exported tools have separate checks, but setup from an empty checkout and bottle has not been replayed end to end.
+
+> [!IMPORTANT]
+> I will keep working on improving this project and making it in the end a complete "launcher" of some sort. Hopefully some of the patches could be integrated directly in CodeWeaver's Crossover to not have the hassle of setting this up.
+> I'm incredibly busy these past weeks (and the coming ones) which is why not much progress has been done. If you're looking for a "working" version, go check https://github.com/gauthierpiarrette/highball which I have tested myself and assert it's working. There's 2 configurations there that do work, each with their own benefits & drawbacks (D3DMetal is the preferred way while I also tested vkd3d-proton which has "less" features but pushes more the hardware). Idk if they fixed online there yet but if you're looking for a launcher that works in a few clicks or to contribute patches, do it there so it benefits most people.
 
 ## Demo
 
